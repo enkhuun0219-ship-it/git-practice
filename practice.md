@@ -1,1 +1,1 @@
-Welcome to Open Source - main version
+Welcome from Enkhuun, greeted by Khuslen - merged version
